@@ -27,7 +27,8 @@ Modpacks can contain multiple Mod folders inside them, so packaging things like 
 * Folder containing your replacement assets. “Textures” for replacing sprites, and “Sounds” for audio.
 * An info.json specific to your mod
 * A pack.png used as an icon for your pack in menus.
-All 3 of these are required for your Pack to work properly so double check everything is correct when troubleshooting your mod.
+
+**All 3 of these are required for your Pack to work properly so double check everything is correct when troubleshooting your mod.**
 
 ### Here is what info.json would contain:
 ```json
