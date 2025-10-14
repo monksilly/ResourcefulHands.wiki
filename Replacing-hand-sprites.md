@@ -21,7 +21,7 @@ Make your profile for White Knuckle and find the Mods in the Online tab. You can
 
 Here is the basic structure of an updated Mod Pack using RHmod.
 Going into the structure: plugins > [Modpack Folder] > [Specific Mod Folder]
-<img width="1246" height="352" alt="image" src="https://github.com/user-attachments/assets/997854a2-4d90-459c-a721-0b7f6eee98f7" />
+<img width="1246" height="300" alt="image" src="https://github.com/user-attachments/assets/997854a2-4d90-459c-a721-0b7f6eee98f7" />
 
 Modpacks can contain multiple Mod folders inside them, so packaging things like palette swaps or just multiple mods together is possible. <br> Here we have what RH looks for in each mod:
 * Folder containing your replacement assets. “Textures” for replacing sprites, and “Sounds” for audio.
@@ -53,7 +53,7 @@ Now, if you wanted to make your own Thunderstore mod, there are a few extra step
 First, make sure you have your own team on thunderstore.
 Afterwards, when setting up the thunderstore mod's structure follow the format guide on their page [here](https://thunderstore.io/c/white-knuckle/create/docs/).
 ### Using the Troubleshoot_Textures pack as reference:
-<img width="1243" height="602" alt="image" src="https://github.com/user-attachments/assets/9013c132-8b48-4d7f-b0b5-db56c48d8a91" /><br>
+<img width="1200" height="450" alt="image" src="https://github.com/user-attachments/assets/9013c132-8b48-4d7f-b0b5-db56c48d8a91" /><br>
 
 Your .zip will look like this, and your file path to the sprites will be through:
 plugins > Troubleshoot Pack > Textures 
