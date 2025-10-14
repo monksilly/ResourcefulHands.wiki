@@ -21,9 +21,12 @@ Make your profile for White Knuckle and find the Mods in the Online tab. You can
 
 Here is the basic structure of an updated Mod Pack using RHmod.
 Going into the structure: plugins > [Modpack Folder] > [Specific Mod Folder]
+
 <img width="1246" height="300" alt="image" src="https://github.com/user-attachments/assets/997854a2-4d90-459c-a721-0b7f6eee98f7" />
 
-Modpacks can contain multiple Mod folders inside them, so packaging things like palette swaps or just multiple mods together is possible. <br> Here we have what RH looks for in each mod:
+_Modpacks can contain multiple Mod folders inside them, so packaging things like palette swaps or just multiple mods together is possible. This is used when [making it a thunderstore mod](https://github.com/triggered0idiot/ResourcefulHands/wiki/Replacing-hand-sprites#making-it-a-thunderstore-mod)._
+<br>
+### Here we have what RH looks for in each mod:
 * Folder containing your replacement assets. “Textures” for replacing sprites, and “Sounds” for audio.
 * An info.json specific to your mod
 * A pack.png used as an icon for your pack in menus.
