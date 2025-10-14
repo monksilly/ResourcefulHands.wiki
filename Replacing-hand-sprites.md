@@ -4,7 +4,7 @@
 You’re going to want to start by gathering the reference sprite sheets in the modding-resources
 thread “Hand Sprites”.
 
-<img width="1246" height="280" alt="image" src="https://github.com/user-attachments/assets/4c588d1d-7156-4b6f-b51e-bb8a738a3d87" /><br>
+<img width="1200" height="250" alt="image" src="https://github.com/user-attachments/assets/4c588d1d-7156-4b6f-b51e-bb8a738a3d87" /><br>
 
 Here is the basic template for the hands that exist in the game (not all are currently in
 use, and there are two others that are not included in this picture, one being a light spoiler). 
