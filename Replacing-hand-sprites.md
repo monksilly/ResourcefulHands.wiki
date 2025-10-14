@@ -1,5 +1,5 @@
 # Custom hand sprites tutorial <br>_by balabanobo_
-###### (This tutorial references content contained in the White Knuckle server)<br>(Additionally, some information has been tweaked for formatting making it slightly different from the google docs version)<br>
+<h6>(This tutorial references content contained in the White Knuckle server)<br>(Additionally, some information has been tweaked for formatting making it slightly different from the google docs version)<br></h6>
 
 You’re going to want to start by gathering the reference sprite sheets in the modding-resources
 thread “Hand Sprites”.
