@@ -77,5 +77,3 @@ You can test you mod pack works properly before uploading to the store via impor
 <img width="771" height="768" alt="image" src="https://github.com/user-attachments/assets/7535e249-4c9f-4868-a631-a215bfc1d292" />
 
 And once you have made sure everything is working as intended, you can upload your mod to the Thunderstore for easy sharing with the community!
-
-### Happy Modding!
