@@ -37,4 +37,4 @@ To build the project and have it automatically deploy to your game folder for te
 3. Build the project in Rider or Visual Studio. The `.dll` will automatically copy to the path defined in your `UserConfig.props`.
 4. Submit a Pull Request.
 
-See our [Contributors List](../CONTRIBUTORS.md) for the amazing people helping this project!
+See our [Contributors List](https://github.com/monksilly/ResourcefulHands/blob/master/CONTRIBUTORS.md) for the amazing people helping this project!
