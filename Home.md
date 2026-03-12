@@ -1,6 +1,11 @@
 # Welcome to the ResourcefulHands wiki!<br>
 
-***ResourcefulHands is resource pack mod for White Knuckle*** that is designed to be a user friendly alterative to editing game files. ResourcefulHands works both on the current early access build and the demo as of writing.
+***ResourcefulHands is resource pack mod for White Knuckle*** that is designed to be a user friendly alterative to editing game files. ResourcefulHands works both on the current early access build and the demo as of writing(sadly not true atm...).
+
+## IMPORTANT FEATURE!
+ResourcefulHands now support Vanilla cosmetic packs! Just download them from the mod manager of your choice and they will show up in the cosmetics tab! no manual tinkering required!
+
+> Due to a weird bug, you need to go into a gamemode and exit it for the packs to show up
 
 ## UI
 ResourcefulHands can handle several user made packs at the same time with order re-arranging.
